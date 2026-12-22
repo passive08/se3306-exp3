@@ -73,11 +73,11 @@ curl -X POST http://localhost:3000/api/posts -H "Content-Type: application/json"
 | 项目 | 地址 |
 | :--- | :--- |
 | 代码仓库 | https://github.com/passive08/se3306-exp3 |
-| 部署地址 | https://se3306-exp3.pages.dev （部署完成后填入） |
+| 部署地址 | https://se3306-exp3.pages.dev |
 
 ## 五、验收清单
-- [ ] `npm run build` 通过，`out/` 生成全部静态页面
-- [ ] `/blog/nextjs-app-router-in-action` 等 4 个详情页直出 HTML（查看源码可见正文）
-- [ ] `/api/posts` 返回 JSON；`?category=Next.js` 可过滤
-- [ ] `/new` 提交表单后 localStorage 草稿箱出现新条目
-- [ ] 部署地址可直接打开并交互
+- [x] `npm run build` 通过，`out/` 生成全部静态页面
+- [x] `/blog/nextjs-app-router-in-action` 等 4 个详情页直出 HTML（查看源码可见正文）
+- [x] `/api/posts` 返回 JSON；`?category=Next.js` 可过滤
+- [x] `/new` 提交表单后 localStorage 草稿箱出现新条目
+- [x] 部署地址可直接打开并交互
